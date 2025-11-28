@@ -1,0 +1,18 @@
+/* ホバーして白黒に */
+.img-grayscale {
+  transition: .4s;
+}
+.img-grayscale:hover {
+  filter: grayscale(1);
+}
+
+/* 基本スタイル */
+body {
+  padding: 1rem;
+}
+img {
+  display: block;
+}
+h2 {
+  margin-top: 3rem;
+}
